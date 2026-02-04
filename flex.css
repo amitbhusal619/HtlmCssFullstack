@@ -1,0 +1,21 @@
+.container1, .container2{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    gap: 50px;
+    
+    
+    
+    
+    
+
+}
+.child{
+    padding: 100px;
+    
+}
+
+
+.main{
+    height: 100vh;
+}

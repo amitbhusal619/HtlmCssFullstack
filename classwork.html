@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .navbar{
+            display: flex;
+            background-color: rgb(19, 19, 26);
+            padding: 20px;
+
+        }
+        .heading{
+            text-align: center;
+            color: white;
+        }
+        .items{
+            flex:1; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            list-style: none;
+            gap: 20px;
+            color: white;
+        }
+      
+        profile{
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            color: white;
+            /* align-items: center; */
+            gap: 5px;
+            justify-content: center;
+        }
+          .profileimage{
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+            justify-content: center;
+        }
+    </style>
+    
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <h2 class="heading" style="font-style: italic;"> Amit Estates</h2>
+        </div>
+
+        <ul class="items">
+            <li> Home </li>
+            <li> About </li>
+            <li> Services </li>
+            <li> Contact </li>
+        </ul>
+        
+           
+/
+           <div class="profile">
+             <img  src="image.png" class=" profileimage" alt="cropped image">
+             <div  style="color: whitesmoke;"> Amit</div>
+
+
+           </div>
+
+    </nav>
+</body>
+</html>

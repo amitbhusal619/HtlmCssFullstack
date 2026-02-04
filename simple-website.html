@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Simple Layout</title>
+
+    <style>
+      /* navbar */
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        background: green;
+      }
+
+      .nav-links {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+      }
+
+      /* images row */
+      .images {
+        display: flex;
+      }
+
+      .images img {
+        width: 50%;
+      }
+
+      /* cards */
+      .cards {
+        display: flex;
+        gap: 20px;
+        padding: 20px;
+      }
+
+      .card {
+        flex: 1;
+        padding: 20px;
+        border: 1px solid #ccc;
+      }
+
+      .card {
+        text-align: center;
+      }
+
+      .card-img {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        object-fit: cover;
+        /* object-fit: contain; */
+        margin-bottom: 10px;
+      }
+
+      .card h1 {
+        font-size: 20px;
+        margin: 10px 0;
+      }
+
+      .card p {
+        font-size: 14px;
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">MySite</div>
+      <ul class="nav-links">
+        <li>Home</li>
+        <li>About</li>
+        <li>Services</li>
+        <li>Contact</li>
+      </ul>
+    </nav>
+
+    <!-- Images left & right -->
+    <div class="images">
+      <img src="./image.png" alt="left" />
+      <img src="./image.png" alt="right" />
+    </div>
+
+    <!-- Cards -->
+    <!-- Cards -->
+    <div class="cards">
+      <div class="card">
+        <img class="card-img" src="./image.png" alt="card image" />
+        <h1>Card One</h1>
+        <p>This is a simple description for card one.</p>
+      </div>
+
+      <div class="card">
+        <img class="card-img" src="./image.png" alt="card image" />
+        <h1>Card Two</h1>
+        <p>This is a simple description for card two.</p>
+      </div>
+    </div>
+  </body>
+</html>
